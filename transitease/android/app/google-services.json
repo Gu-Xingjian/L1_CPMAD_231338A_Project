@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "865697401526",
+    "firebase_url": "https://transitease-4f750-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "transitease-4f750",
+    "storage_bucket": "transitease-4f750.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865697401526:android:03595b75e2033d0d5b3417",
+        "android_client_info": {
+          "package_name": "transitease.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ93Sebu8efuT82FfdVbhdK-Wz_A1S1cM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
